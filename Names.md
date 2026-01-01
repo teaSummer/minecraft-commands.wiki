@@ -47,23 +47,23 @@
 
 
 <details>
-<summary><b>説明（臺灣正體）</b></summary>
+<summary><b>說明（臺灣正體）</b></summary>
 
-### 文件名稱説明
-* `available` — 當前可用的命令（不含`developer`和`joke`）
-* `developer` — 開發者版本、集成開發環境和調試工具的獨有命令
-* `entire` — 全部命令
-* `joke` — 愚人節版本獨有命令
-* `removed` — 已移除的命令（不含`developer`和`joke`）
-* `whole` — 全部命令（不含`developer`和`joke`）
+### 檔名稱說明
+* `available` — 當前可用的指令（不含`developer`和`joke`）
+* `developer` — 開發者版本、整合開發環境和除錯工具的獨有指令
+* `entire` — 全部指令
+* `joke` — 愚人節版本獨有指令
+* `removed` — 已移除的指令（不含`developer`和`joke`）
+* `whole` — 全部指令（不含`developer`和`joke`）
 
-### 文件夾名稱説明
-* `all-editions` — 所有版本（都加入過）的命令
-* `bedrock-edition` — 基岩版獨有命令
-* `bedrock-education-editions` — 基岩版和教育版的獨有命令
-* `education-edition` — 教育版獨有命令
-* `java-bedrock-editions` — Java版和基岩版的獨有命令
-* `java-edition` — Java版獨有命令
-* `where` — 暫時還不確定版本的命令（不過可能已經放在以上文件夾中）
+### 資料夾名稱說明
+* `all-editions` — 所有版本（都加入過）的指令
+* `bedrock-edition` — 基岩版獨有指令
+* `bedrock-education-editions` — 基岩版和教育版的獨有指令
+* `education-edition` — 教育版獨有指令
+* `java-bedrock-editions` — Java版和基岩版的獨有指令
+* `java-edition` — Java版獨有指令
+* `where` — 暫時還不確定版本的指令（不過可能已經放在以上資料夾中）
 <hr>
 </details>
