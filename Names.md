@@ -1,5 +1,5 @@
 <details>
-<summary><b>Instruction (English)</b></summary>
+<summary><b>Instructions (English)</b></summary>
 
 ### File Name Instruction
 * `available` - Available commands (excluding `developer` and `joke`)
