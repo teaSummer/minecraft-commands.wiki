@@ -1,5 +1,5 @@
 <details>
-<summary><b>Instruction (English)</b></summary><br>
+<summary><b>Instruction (English)</b></summary>
 
 ### File Name Instruction
 * `available` - Available commands (excluding `developer` and `joke`)
@@ -23,7 +23,7 @@
 
 
 <details>
-<summary><b>说明（大陆简体）</b></summary><br>
+<summary><b>说明（大陆简体）</b></summary>
 
 ### 文件名称说明
 * `available` — 当前可用的命令（不含`developer`和`joke`）
@@ -47,7 +47,7 @@
 
 
 <details>
-<summary><b>說明（臺灣正體）</b></summary><br>
+<summary><b>說明（臺灣正體）</b></summary>
 
 ### 檔名稱說明
 * `available` — 當前可用的指令（不含`developer`和`joke`）
